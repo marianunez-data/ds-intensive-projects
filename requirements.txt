@@ -1,0 +1,27 @@
+# Data Science Foundations — Project Dependencies
+# Install: pip install -r requirements.txt
+
+# Core
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Statistical Testing
+scipy>=1.12.0
+
+# Machine Learning (Projects 06, 07)
+scikit-learn>=1.4.0
+
+# Explainability (Project 06)
+shap>=0.44.0
+
+# Hyperparameter Optimization (Project 06)
+optuna>=3.5.0
+
+# Notebooks
+jupyter>=1.0.0
+notebook>=7.0.0
