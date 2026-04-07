@@ -151,7 +151,7 @@ Each project addresses a real-world business problem using structured methodolog
 
 ```bash
 # Clone the repository
-git clone https://github.com/marianunez-data/data-science-foundations.git
+git clone https://github.com/marianunez-data/ds-intensive-projects.git
 cd data-science-foundations
 
 # Create and activate virtual environment
