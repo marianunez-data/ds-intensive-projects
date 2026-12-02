@@ -22,22 +22,22 @@ Each project addresses a real-world business problem using structured methodolog
 
 ---
 
-## 01 — Music Streaming Analysis
+## 01: Music Streaming Analysis
 
 **Business Problem:** Compare music streaming behavior between users in two major cities to validate marketing hypotheses about listening patterns and inform city-specific content strategy.
 
 **Approach:** Cleaned and preprocessed 65K streaming records, engineered temporal features, then tested three hypotheses about user activity differences by day of week, peak hours, and genre preferences using chi-square tests of independence.
 
 **Key Findings:**
-- User activity patterns differ significantly between cities (χ² = 891.56, p ≈ 0) — Springfield peaks Monday/Friday while Shelbyville peaks Wednesday
-- Genre preferences are statistically different (p < 0.001) but practically similar — same top 5 genres with <2pp share differences
+- User activity patterns differ significantly between cities (χ² = 891.56, p ≈ 0), Springfield peaks Monday/Friday while Shelbyville peaks Wednesday
+- Genre preferences are statistically different (p < 0.001) but practically similar, same top 5 genres with <2pp share differences
 - Both cities share three daily listening peaks (8-9 AM, 1-2 PM, 8-9 PM), enabling unified time-slot targeting
 
 **Stack:** `pandas` · `matplotlib` · `seaborn` · `scipy`
 
 ---
 
-## 02 — Instacart Basket Analysis
+## 02: Instacart Basket Analysis
 
 **Business Problem:** Analyze grocery ordering patterns across 480K orders and 4.5M order-product records to understand purchasing behavior, reorder habits, and product popularity for inventory and recommendation optimization.
 
@@ -45,7 +45,7 @@ Each project addresses a real-world business problem using structured methodolog
 
 **Key Findings:**
 - Bimodal reorder distribution: weekly shoppers (7-day peak) and monthly shoppers (30-day cap)
-- 35.2% of customers made only a single order — the largest retention opportunity
+- 35.2% of customers made only a single order, the largest retention opportunity
 - Bananas dominate with >84% reorder rate; produce and dairy drive repeat purchasing
 - Median basket size of 8 items suggests room for cross-selling to increase average order value
 
@@ -53,7 +53,7 @@ Each project addresses a real-world business problem using structured methodolog
 
 ---
 
-## 03 — Telecom Plan Comparison
+## 03: Telecom Plan Comparison
 
 **Business Problem:** Determine which of two prepaid telecom plans (Surf vs Ultimate) generates more revenue to inform advertising budget allocation across 500 customers.
 
@@ -63,13 +63,13 @@ Each project addresses a real-world business problem using structured methodolog
 - Ultimate generates higher per-user revenue ($72 vs $57, p < 0.001, Cohen's d = -0.41 small effect)
 - Levene's test detected unequal variances (p < 0.001) → correctly applied Welch's t-test
 - No regional revenue difference between NY-NJ and other markets (p = 0.57, d = -0.07 negligible)
-- Cohort analysis revealed Surf overages grow with customer tenure — upsell window at 6+ months
+- Cohort analysis revealed Surf overages grow with customer tenure, upsell window at 6+ months
 
 **Stack:** `pandas` · `numpy` · `scipy.stats` · `plotly` · `matplotlib` · `seaborn`
 
 ---
 
-## 04 — Video Game Market Analysis
+## 04: Video Game Market Analysis
 
 **Business Problem:** Identify patterns that determine video game success across platforms, genres, and regions (NA, EU, JP) to plan worldwide advertising campaigns for an online game store.
 
@@ -85,9 +85,9 @@ Each project addresses a real-world business problem using structured methodolog
 
 ---
 
-## 05 — Ride-Sharing & SQL Analysis
+## 05: Ride-Sharing & SQL Analysis
 
-**Business Problem:** Analyze the Chicago taxi market for Zuber's launch — identify competitors, popular destinations, and quantify weather impact on trip duration using SQL-extracted data.
+**Business Problem:** Analyze the Chicago taxi market for Zuber's launch, identify competitors, popular destinations, and quantify weather impact on trip duration using SQL-extracted data.
 
 **Approach:** Wrote SQL queries against a relational database to extract three analysis datasets. Built modular Python functions for the statistical pipeline. Applied full hypothesis testing workflow: duplicate removal (197 rows) → Levene's test → t-test → Cohen's d effect size.
 
@@ -101,7 +101,7 @@ Each project addresses a real-world business problem using structured methodolog
 
 ---
 
-## 06 — Mobile Plan Classification
+## 06: Mobile Plan Classification
 
 **Business Problem:** Build a classification model to recommend the optimal mobile plan (Smart or Ultra) for legacy customers based on usage behavior. Target accuracy: ≥ 0.75.
 
@@ -110,14 +110,14 @@ Each project addresses a real-world business problem using structured methodolog
 **Results:**
 - Optuna-tuned Random Forest: **0.82 accuracy**, **0.83 ROC-AUC** (CV: 0.82 ± 0.02)
 - Threshold analysis: lowering from 0.50 → 0.36 improves Ultra recall from 54% to 62% with minimal accuracy loss
-- SHAP confirmed `mb_used` as the dominant predictor — aligns with business logic (Ultra = higher data plan)
+- SHAP confirmed `mb_used` as the dominant predictor, aligns with business logic (Ultra = higher data plan)
 - Discussed why Optuna chose `class_weight=None` over `balanced` for a 70/30 split
 
 **Stack:** `scikit-learn` · `Pipeline` · `Optuna` · `SHAP` · `StratifiedKFold`
 
 ---
 
-## 07 — Bank Customer Churn Prediction
+## 07: Bank Customer Churn Prediction
 
 **Business Problem:** Predict whether a bank customer will churn. Target: F1 ≥ 0.59.
 
@@ -126,7 +126,7 @@ Each project addresses a real-world business problem using structured methodolog
 **Results:**
 - Random Forest: **F1 = 0.64**, **AUC-ROC = 0.87** (exceeds 0.59 target)
 - Threshold tuning: optimized threshold (0.45) improves recall from 70% to 76% while maintaining F1 above target
-- Critical finding: customers aged 41-50 with 3+ products churn at **92.6%** — immediate retention target
+- Critical finding: customers aged 41-50 with 3+ products churn at **92.6%**, immediate retention target
 - Tiered response strategy: urgent (>0.60 probability), proactive (0.40-0.60), monitor (<0.40)
 
 **Stack:** `scikit-learn` · `LogisticRegression` ·  `RandomForestClassifier` · `StandardScaler` · `scipy.stats` · Threshold Optimization
