@@ -206,3 +206,7 @@ data-science-foundations/
     ├── bank_churn_prediction.ipynb
     └── data/
 ```
+
+---
+
+**Maria Camila Gonzalez Nuñez** · [GitHub](https://github.com/marianunez-data) · [LinkedIn](https://www.linkedin.com/in/marianunez-data) · [Portfolio](https://marianunez-data.github.io)
